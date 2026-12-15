@@ -1,0 +1,7 @@
+numpy==2.5.4
+matplotlib==3.11.2
+tqdm==4.70.1
+scikit-learn==1.9.1
+
+kagglehub==1.0.3
+pillow==13.0.0
