@@ -9,7 +9,7 @@ from age_classifier import AgeClassifier, age_memberships
 
 class AgeTests(unittest.TestCase):
     def test_training_and_reload(self):
-        model = AgeClassifier(AgeClassifier.AGE_FEATURES, 7, 4, 1, 0.001)
+        model = AgeClassifier(AgeClassifier.AGE_FEATURES, 7, 4, 1, 0.001, device="cpu")
         images = np.random.default_rng(5).random((2, 64, 64))
         ages = np.array([[18], [42]])
         weights = model.conv_weights
@@ -32,7 +32,7 @@ class AgeTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "age.npz"
             model.save(path)
-            restored = AgeClassifier(AgeClassifier.AGE_FEATURES, 7, 4, 1)
+            restored = AgeClassifier(AgeClassifier.AGE_FEATURES, 7, 4, 1, device="cpu")
             restored.load(path)
             np.testing.assert_allclose(restored.predict(images), model.predict(images))
 

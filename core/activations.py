@@ -1,14 +1,16 @@
-import numpy as np
+from .backend import array_module
 
 class ActivationFunction:
-    
+
     # sigmoid hidden activation function
     @staticmethod
     def sigmoid(z):
-        return 1 / (1 + np.exp(-z))
+        xp = array_module(z)
+        return 1 / (1 + xp.exp(-z))
 
     # softmax output activation function
     @staticmethod
     def softmax(z):
-        exp_z = np.exp(z - np.max(z, axis=1, keepdims=True))
-        return exp_z / np.sum(exp_z, axis=1, keepdims=True)
+        xp = array_module(z)
+        exp_z = xp.exp(z - xp.max(z, axis=1, keepdims=True))
+        return exp_z / xp.sum(exp_z, axis=1, keepdims=True)
