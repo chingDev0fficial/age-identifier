@@ -1,4 +1,5 @@
 from pathlib import Path
+from artifacts import atomic
 import numpy as np
 
 from core.backend import Backend, array_module, host, memory_guard
@@ -194,7 +195,11 @@ class AgeClassifier(ActivationFunction, LossFunction):
         path.parent.mkdir(parents=True, exist_ok=True)
 
         # Save trained weights and biases
-        np.savez_compressed(path, **self.metadata, **{name: host(getattr(self, name)) for name in self.parameters})
+        if not str(path).endswith(".npz"):
+            path = Path(str(path) + ".npz")
+        with atomic(path, binary=True) as stream:
+            np.savez_compressed(stream, **self.metadata,
+                                **{name: host(getattr(self, name)) for name in self.parameters})
 
         print(f"Model saved to {path}")
 

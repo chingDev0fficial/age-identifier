@@ -1,0 +1,92 @@
+{
+  "count": 1338,
+  "mse": 204.61432755946757,
+  "mae": 10.163701303693033,
+  "rmse": 14.304346456915379,
+  "median_absolute_error": 6.814117908477783,
+  "r2": 0.6332678691096492,
+  "mean_signed_error": 0.6995246666963859,
+  "within_1_pct": 8.819133034379671,
+  "within_3_pct": 23.99103139013453,
+  "within_5_pct": 38.93871449925261,
+  "within_10_pct": 63.153961136023916,
+  "groups": {
+    "0-12": {
+      "count": 154,
+      "support": "observed",
+      "mae": 9.155293185989578,
+      "rmse": 14.022106665039313,
+      "mean_signed_error": 8.661757295781916,
+      "within_5_pct": 52.5974025974026
+    },
+    "13-19": {
+      "count": 172,
+      "support": "observed",
+      "mae": 9.640146058659221,
+      "rmse": 14.389210264214503,
+      "mean_signed_error": 7.9753431913464565,
+      "within_5_pct": 41.86046511627907
+    },
+    "20-29": {
+      "count": 354,
+      "support": "observed",
+      "mae": 8.44327853628471,
+      "rmse": 12.166728933088084,
+      "mean_signed_error": 5.054747228568557,
+      "within_5_pct": 44.632768361581924
+    },
+    "30-39": {
+      "count": 57,
+      "support": "observed",
+      "mae": 7.387089009870563,
+      "rmse": 9.377883581061916,
+      "mean_signed_error": -1.2730441511723034,
+      "within_5_pct": 38.59649122807017
+    },
+    "40-49": {
+      "count": 213,
+      "support": "observed",
+      "mae": 10.078768345111973,
+      "rmse": 13.053571518378048,
+      "mean_signed_error": -1.6073911469866973,
+      "within_5_pct": 35.2112676056338
+    },
+    "50-59": {
+      "count": 0,
+      "support": "missing"
+    },
+    "60-69": {
+      "count": 194,
+      "support": "observed",
+      "mae": 12.325409407468186,
+      "rmse": 15.746775679249966,
+      "mean_signed_error": -4.161344587188406,
+      "within_5_pct": 27.835051546391753
+    },
+    "70+": {
+      "count": 194,
+      "support": "observed",
+      "mae": 13.315053163115511,
+      "rmse": 18.454199073734802,
+      "mean_signed_error": -12.0456056004947,
+      "within_5_pct": 30.412371134020617
+    }
+  },
+  "analysis": {
+    "final_train_mae": 4.285015106201172,
+    "final_val_mae": 10.879867553710938,
+    "best_epoch": 23,
+    "selected_train_mae": 6.313498497009277,
+    "selected_val_mae": 10.205451011657715,
+    "minimum_val_mae": 10.205451011657715,
+    "test_mae": 10.163701303693033,
+    "best_epoch_gap": 3.8919525146484375,
+    "val_mae_change_from_first": -9.596963882446289,
+    "val_mae_change_since_selection": 0.6744165420532227,
+    "stopped_early": true,
+    "observations": [
+      "Training MAE fell while validation MAE rose after selection. Possible overfitting.",
+      "Recent validation MAE fluctuated. Inspect the curve for instability."
+    ]
+  }
+}

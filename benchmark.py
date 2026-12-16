@@ -104,8 +104,8 @@ if __name__ == "__main__":
     rng = np.random.default_rng(123)
     n = args.batch_size * args.batches
     if args.faces:
-        from data import load_age_dataset
-        images, _, labels, _ = load_age_dataset()
+        from data import load_splits
+        (images, labels), _, _, _ = load_splits()
     else:
         images = rng.random((n, 64, 64), dtype=np.float32)
         labels = rng.integers(6, 99, (n, 1)).astype(np.float32)

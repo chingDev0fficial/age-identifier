@@ -1,0 +1,92 @@
+{
+  "seed": 42,
+  "split": {
+    "train_ratio": 0.7,
+    "validation_ratio": 0.15,
+    "test_ratio": 0.15,
+    "seed": 42,
+    "subject_grouping": false,
+    "removed": 177,
+    "conflicting_groups": 57,
+    "sizes": {
+      "train": 6244,
+      "validation": 1338,
+      "test": 1338
+    },
+    "distribution": {
+      "train": {
+        "0-12": 718,
+        "13-19": 805,
+        "20-29": 1649,
+        "30-39": 266,
+        "40-49": 996,
+        "50-59": 0,
+        "60-69": 903,
+        "70+": 907
+      },
+      "validation": {
+        "0-12": 154,
+        "13-19": 173,
+        "20-29": 354,
+        "30-39": 57,
+        "40-49": 213,
+        "50-59": 0,
+        "60-69": 193,
+        "70+": 194
+      },
+      "test": {
+        "0-12": 154,
+        "13-19": 172,
+        "20-29": 354,
+        "30-39": 57,
+        "40-49": 213,
+        "50-59": 0,
+        "60-69": 194,
+        "70+": 194
+      }
+    },
+    "fingerprints": {
+      "train": "4a3048d7e386cfcfbb6acb89d574737b0ed3d21120eae5403390bf205f8ca465",
+      "validation": "132265bbaf70cca2cb16430bad5377735011e22a20c5479e8dd7b4241672cef4",
+      "test": "7aaf462cf398cd6f2a8515b31c403f83a7e7a798d006578f3f1d772374e6bc15"
+    }
+  },
+  "backend": "CuPy GPU NVIDIA GeForce RTX 5060 Laptop GPU",
+  "dtype": "float32",
+  "learning_rate": 0.001,
+  "batch_size": 32,
+  "max_epochs": 100,
+  "completed_epochs": 33,
+  "best_epoch": 23,
+  "best_metrics": {
+    "epoch": 23,
+    "train_mse": 70.65106201171875,
+    "train_mae": 6.313498497009277,
+    "train_rmse": 8.405418395996094,
+    "val_mse": 195.93978881835938,
+    "val_mae": 10.205451011657715,
+    "val_rmse": 13.997849464416504,
+    "learning_rate": 0.001,
+    "epoch_seconds": 0.6626777999917977,
+    "patience_counter": 0
+  },
+  "monitor": "val_mae",
+  "patience": 10,
+  "min_delta": 0.01,
+  "early_stopping": true,
+  "stopped_early": true,
+  "stop_reason": "No val_mae gain beyond 0.01 for 10 epochs",
+  "restore_best_weights": true,
+  "duration_seconds": 26.740624699974433,
+  "architecture": {
+    "input_size": 7688,
+    "hidden_size1": 32,
+    "hidden_size2": 20,
+    "output_size": 1
+  },
+  "convolution": {
+    "filters": 8,
+    "kernel": 3,
+    "stride": 2
+  }
+}
