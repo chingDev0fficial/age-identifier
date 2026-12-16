@@ -67,7 +67,7 @@
     "val_mae": 10.205451011657715,
     "val_rmse": 13.997849464416504,
     "learning_rate": 0.001,
-    "epoch_seconds": 0.6626777999917977,
+    "epoch_seconds": 0.47745830001076683,
     "patience_counter": 0
   },
   "monitor": "val_mae",
@@ -77,7 +77,7 @@
   "stopped_early": true,
   "stop_reason": "No val_mae gain beyond 0.01 for 10 epochs",
   "restore_best_weights": true,
-  "duration_seconds": 26.740624699974433,
+  "duration_seconds": 15.530917700030841,
   "architecture": {
     "input_size": 7688,
     "hidden_size1": 32,
